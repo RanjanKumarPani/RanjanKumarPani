@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Ranjan Kumar 👋  
 
-<!--
-**RanjanKumarPani/RanjanKumarPani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+*Aspiring AI Engineer | Data Analyst | Software Developer*  
 
-Here are some ideas to get you started:
+## 🚀 About Me  
+🎓 Electronics & Telecommunication Student  
+🔥 Interested in *AI, ML, Data Analytics, IoT, Robotics*  
+💡 Love building projects and solving real-world problems  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Skills  
+*Programming Languages*: Python, C, Java  
+*Web*: HTML, Node.js  
+*Databases*: MySQL, MongoDB Atlas  
+*AI/ML*: Machine Learning, Deep Learning, Data Analytics  
+
+## 📌 Projects  
+🔹 Diabetic Retinopathy Detection using CNN (EfficientNetB4)  
+🔹 IoT-based Health Monitoring System  
+🔹 Gesture Controlled Device using TinyML  
+🔹 Origami-based Electronic Skin (Conceptual Research Paper)  
+
+## 🌐 Connect With Me  
+📧 Email: [ranjankumarpani8260@gmail.com]  
+💼 LinkedIn: [https://www.linkedin.com/in/ranjan-kumar-pani-135124347]  
+🐙 GitHub: []
